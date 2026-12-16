@@ -1,5 +1,9 @@
 # simpleShot
 
+[Try the illustrated desktop](https://simpleshot.nheer.io/#demo). Frame the lighthouse or sailboat, change the filename and preview the share link. The demo never reads your screen or uploads a file.
+
+The instructions below describe the original Linux tool from 2015. See the [website guide](website/README.md) to build and test the browser demo.
+
 ___Version___: 0.2.0 <br>
 ___Author___: Niklas Heer<br>
 ___License___: GPLv3

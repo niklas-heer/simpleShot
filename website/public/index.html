@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>simpleShot · An illustrated screenshot demo</title>
+  <meta name="description" content="Select a piece of a lighthouse desktop, generate a filename and preview the share link in a simulation of simpleShot, a Linux screenshot tool from 2015.">
+  <link rel="canonical" href="https://simpleshot.nheer.io/">
+  <meta property="og:title" content="simpleShot · From a screenshot to a link">
+  <meta property="og:description" content="Try a Linux screenshot workflow from 2015 on an illustrated desktop.">
+  <meta property="og:image" content="https://simpleshot.nheer.io/desktop.svg">
+  <meta property="og:url" content="https://simpleshot.nheer.io/">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="/icon.svg">
+  <link rel="preload" href="/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.mjs"></script>
+</head>
+<body>
+  <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="crop" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/><circle cx="12" cy="12" r="4"/></symbol>
+    <symbol id="rotate" viewBox="0 0 24 24"><path d="M4 10a8 8 0 1 1 1 7M4 4v6h6"/></symbol>
+    <symbol id="link" viewBox="0 0 24 24"><path d="M10 7l2-2a5 5 0 0 1 7 7l-2 2M7 10l-2 2a5 5 0 0 0 7 7l2-2M9 15l6-6"/></symbol>
+    <symbol id="sheets" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M16 5V3H4v13h1"/></symbol>
+  </svg>
+  <header>
+    <a class="brand" href="#demo"><img width="39" height="39" src="/icon.svg" alt="">simpleShot</a>
+    <nav>
+      <a href="#history">How it worked</a>
+      <a href="https://github.com/niklas-heer/simpleShot" data-event="github">GitHub <svg aria-hidden="true"><use href="#out"/></svg></a>
+    </nav>
+  </header>
+  <main>
+    <section id="demo" aria-label="Screenshot demo">
+      <div class="intro">
+        <h1>From a screenshot to a link<span>.</span></h1>
+        <p>Try a Linux screenshot tool from 2015 on this illustrated desktop. The demo never reads your screen or uploads a file.</p>
+      </div>
+      <noscript>Turn on JavaScript to try the crop tool, or read how the original worked below.</noscript>
+      <div class="workbench">
+        <div class="workspace">
+          <div class="line">
+            <h2>Sample desktop</h2>
+            <span class="dimensions" id="size">400 × 320 px</span>
+          </div>
+          <div id="screen">
+            <img id="scene" src="/desktop.svg" width="960" height="600" alt="A desktop with two folders, a sailboat and a lighthouse at sunset." draggable="false">
+            <button type="button" id="area" aria-label="Move or resize selection" aria-describedby="hint position" disabled>
+              <span class="grip nw"></span><span class="grip ne"></span>
+              <span class="grip sw"></span><span class="grip se"></span>
+            </button>
+          </div>
+          <div class="presets" role="group" aria-label="Select a region">
+            <button data-preset="lighthouse" aria-pressed="true">Lighthouse</button>
+            <button data-preset="sailboat" aria-pressed="false">Sailboat</button>
+            <button data-preset="all" aria-pressed="false">Full desktop</button>
+          </div>
+          <p id="hint">Drag to draw a box. Move it with the arrow keys or hold <kbd>Shift</kbd> and use the arrows to resize. Press <kbd>Enter</kbd> to capture.</p>
+          <span id="position" class="sr"></span>
+        </div>
+        <div class="inspector">
+          <div class="line"><h2>Selection</h2><span class="status" id="stage">Live preview</span></div>
+          <div class="paper">
+            <canvas width="400" height="320" aria-label="Preview of the selected area" role="img"></canvas>
+          </div>
+          <div class="name">
+            <code id="filename"></code>
+            <button id="generate" title="New filename"><svg aria-hidden="true"><use href="#rotate"/></svg>New name</button>
+          </div>
+          <div class="options">
+            <label>Alphabet<select id="alphabet"><option value="alphanum">Letters + digits</option><option value="alpha">Letters</option><option value="number">Digits</option></select></label>
+            <label>Length<select id="length"><option>4</option><option selected>6</option><option>8</option><option>10</option><option>12</option></select></label>
+            <label>Format<select id="type"><option value="jpg">JPG</option><option value="png">PNG</option></select></label>
+          </div>
+          <button id="capture" class="primary" disabled><svg aria-hidden="true"><use href="#crop"/></svg>Capture selection</button>
+          <button id="share" class="primary" hidden><svg aria-hidden="true"><use href="#link"/></svg>Preview share link</button>
+          <div class="receipt" id="receipt" hidden>
+            <span>Simulated link</span>
+            <code id="url"></code>
+          </div>
+          <p id="result" role="status">This preview stays in your browser.</p>
+          <button id="again" hidden><svg aria-hidden="true"><use href="#rotate"/></svg>Take another</button>
+        </div>
+        <div class="terminal">
+          <span class="prompt" aria-hidden="true">$</span>
+          <code id="command" aria-label="Equivalent simpleShot command">simpleShot --select</code>
+          <button id="copy"><svg aria-hidden="true"><use href="#sheets"/></svg><span role="status">Copy command</span></button>
+        </div>
+      </div>
+    </section>
+    <section id="history" aria-labelledby="history-title">
+      <div>
+        <p class="eyebrow">Linux / Go / v0.2.0</p>
+        <h2 id="history-title">One keyboard shortcut,<br> three small tools.</h2>
+        <a href="https://github.com/niklas-heer/simpleShot/blob/master/simpleShot.go" data-event="github">Read the original Go code <svg aria-hidden="true"><use href="#out"/></svg></a>
+      </div>
+      <ol>
+        <li><h3>Select a region</h3><p>In 2015, you could bind simpleShot to a keyboard shortcut. It used ImageMagick’s <code>import -frame</code> to take a screenshot. In version 0.2.0 the command was the same with or without <code>--select</code>.</p></li>
+        <li><h3>Name the file</h3><p>The Go program picked six random letters and digits by default. Change the length, alphabet or format above to see the flags and the resulting filename.</p></li>
+        <li><h3>Share the result</h3><p>With <code>--upload</code>, simpleShot sent the image to an FTP server and used xclip to put the URL on the clipboard. This historical demo shows a fictional URL instead. Only the copy button writes to your clipboard.</p></li>
+      </ol>
+    </section>
+  </main>
+  <footer>
+    <a href="https://nheer.io/?v=1">More projects <svg aria-hidden="true"><use href="#out"/></svg></a>
+    <details>
+      <summary>Privacy</summary>
+      <p>I count daily totals for views, selections, captures, filename changes, share previews, command copies and GitHub clicks. Each counts once per page load. No images, coordinates, names or visitor IDs go to the counter. Do Not Track and Global Privacy Control turn it off.</p>
+    </details>
+    <a href="https://nheer.com/">Niklas Heer</a>
+  </footer>
+</body>
+</html>

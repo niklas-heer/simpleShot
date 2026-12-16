@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="600" viewBox="0 0 960 600">
+  <title>Evening at the headland</title>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#f99072"/><stop offset="1" stop-color="#ffda91"/>
+    </linearGradient>
+    <linearGradient id="sea" x2=".2" y2="1">
+      <stop stop-color="#48a9b5"/><stop offset="1" stop-color="#23708e"/>
+    </linearGradient>
+    <path id="gull" d="M-18 0Q-7-3 0 5Q6-6 21-6Q7-11-1 0Q-9-6-18 0" fill="#24354c"/>
+    <g id="tree">
+      <path d="M0 0l-18 40h8l-17 30h12l-18 34H33L15 70h10L11 39h7z" fill="#153b4d"/>
+      <path d="M0 0l-6 48 6-4-7 32 7-6-5 34h-28l18-34h-12l17-30h-8z" fill="#235765"/>
+      <path d="M-3 100h6v20h-6z" fill="#153b4d"/>
+    </g>
+    <g id="folder">
+      <path d="M0 4h15l5 4h22v26H0z" fill="#f3a347" stroke="#313859" stroke-width="1.5" stroke-linejoin="round"/>
+      <path d="M2 9h37v18H2z" fill="#fff5df"/>
+      <rect y="13" width="43" height="23" rx="3" fill="#ffda74" stroke="#313859" stroke-width="1.5"/>
+      <path d="M5 18h33" stroke="#fff4af" stroke-width="2"/>
+    </g>
+    <path id="wave" d="M0 0h79m13 0h14m14 0h29m-65 12h48M43 13h20" stroke="#ceede1" stroke-width="2.5" opacity=".6" stroke-linecap="round"/>
+  </defs>
+
+  <path fill="url(#sky)" d="M0 20h960v365H0z"/>
+  <circle cx="412" cy="219" r="95" fill="#fff4c4"/>
+  <path fill="#ffe2aa" d="M54 144h281l-52-7-33-2-26-16-30-1-25-16-43 6-26 20-44 4zM624 92h311l-72-7-31-12-52 4-23 8-65 1zM715 250h247v-47l-50 13-27-4-26-10-47 4-38 30z"/>
+  <path d="M120 159h78m134 51h117m-22 8h56m279-102h61m-644 93h52" stroke="#fff2bb" stroke-width="5" stroke-linecap="round"/>
+  <use xlink:href="#gull" transform="translate(458 131) rotate(-5)"/>
+  <use xlink:href="#gull" transform="translate(500 156) scale(.63)"/>
+  <use xlink:href="#gull" transform="translate(520 115) scale(.49)"/>
+  <use xlink:href="#gull" transform="translate(728 212) scale(.75)"/>
+  <use xlink:href="#gull" transform="translate(755 202) scale(.49)"/>
+  <path d="M0 285l42-4 115 24 110-23 60 17 42-4 56 34 61-4 72 33 120-30L960 347v50H0z" fill="#d37c68"/>
+  <path d="M0 258l86-5 100 48 72 8 71 30 55-4 76 41H0z" fill="#a6646e"/>
+  <path d="M0 275l121 35 65 34 88 8 60 26H0z" fill="#6c5670"/>
+  <path d="M0 322l91 19 40 22 107 21H0z" fill="#334766"/>
+  <path fill="url(#sea)" d="M0 373h960v227H0z"/>
+  <path d="M0 375h960" stroke="#fff0b7" stroke-width="4"/>
+  <path d="M323 381h197m-159 9h154m-188 11h127m-74 13h139m-196 13h92m24 0h31m-85 16h42m25 0h56m-125 15h83m-147 19h93m6 0h34m16 0h35m-87 16h54m-97 24h67m-32 31h52m-105 19h32" fill="none" stroke="#ffe2a1" stroke-width="6" stroke-linecap="round"/>
+  <use xlink:href="#wave" x="30" y="406"/><use xlink:href="#wave" x="81" y="489"/><use xlink:href="#wave" x="479" y="505"/>
+  <use xlink:href="#wave" x="290" y="546"/><use xlink:href="#wave" x="157" y="565"/><use xlink:href="#wave" x="674" y="530"/>
+
+  <!-- The sloop and its reflection -->
+  <path d="M184 450l27 34 34 3-24 13 34-4-9 27h17l3-46 27-26z" fill="#17536e" opacity=".6"/>
+  <path d="M180 445h116l-25 16h-71z" fill="#172f47"/>
+  <path d="M193 467h108m-96 14h25m-65-32h12m75 41h45" stroke="#a9dad7" stroke-width="3"/>
+  <path d="M246 315v131" stroke="#19374d" stroke-width="4"/>
+  <path d="M239 323l-64 110h64z" fill="#fffae1"/>
+  <path d="M252 351l43 83h-43z" fill="#f6593d"/>
+  <path d="M192 414l8-14h39v14z" fill="#ffc772"/>
+  <path d="M244 316l-37 9 37 6z" fill="#f4513c"/>
+
+  <!-- Headland -->
+  <path fill="#184457" d="M424 412l14-28 35-5 29-34 61-7 23-22 147-10 77-41 150-10v243l-143-36-63 2-54-28-63-4-29-12-93 3z"/>
+  <path fill="#31666b" d="M433 402l17-19 28-4 27-35 93-20-26 24-17 20-52 9-16 27zM631 397l48-63 45-9-21 25-33 10z"/>
+  <path fill="#94a054" d="M472 380l25-48 61-27 90-14 65 5 97-41 150-4-69 41-96 31-195 9-63 15z"/>
+  <path fill="#e0b158" d="M472 380l25-48 61-27 90-14 65 5-105 14-50 14-43 12z"/>
+  <path d="M505 344l68-17 124-14 94-14 86-47" fill="none" stroke="#ffdfa1" stroke-width="4"/>
+  <path d="M408 419h63l29 8h78l12 5h24m-144 5h50m158 16h44m-58 5h36" fill="none" stroke="#dbf2dd" stroke-width="4"/>
+
+  <!-- Lighthouse -->
+  <path d="M612 175l-15 126 78-3-15-123z" fill="#fff7d4" stroke="#3b3943" stroke-width="2"/>
+  <path d="M609 202h54l4 28h-61zM603 260h67l4 28h-74z" fill="#ed4934"/>
+  <path d="M642 176l1 123h32l-15-123z" fill="#593a50" opacity=".28"/>
+  <path d="M626 297v-19a7 7 0 0114 0v19M627 190h7v10h-7zM625 237h7v12h-7z" fill="#153346"/>
+  <path d="M599 165h74l-10 13h-54zM614 131h44v34h-44z" fill="#192f45"/>
+  <path d="M619 137h34v20h-34z" fill="#ffce6b"/>
+  <path d="M628 135v26m16 0v-26M636 94v28m-36 45v-17h14m44 0h14v17" stroke="#192f45" stroke-width="3"/>
+  <path d="M605 132l31-21 31 21z" fill="#e23926" stroke="#243449" stroke-width="3"/>
+  <path d="M638 98l34 9-34 3z" fill="#e85638"/>
+  <path d="M667 276h104v32H667z" fill="#f0be80"/>
+  <path d="M698 249l-34 27 105 3 12-4-32-26z" fill="#ac382e"/>
+  <path d="M659 308v-32l27-23 28 23v32z" fill="#fff1cd"/>
+  <path d="M655 275l31-27 32 27" fill="none" stroke="#ed4c2b" stroke-width="7"/>
+  <path d="M683 309v-21h10v21m-10-43h7v8h-7zM725 285h8v12h-8zm18 0h8v12h-8z" fill="#263951"/>
+
+  <use xlink:href="#tree" transform="translate(819 215) scale(.85)"/>
+  <use xlink:href="#tree" transform="translate(850 160) scale(1.3)"/>
+  <use xlink:href="#tree" transform="translate(885 174) scale(1.15)"/>
+  <use xlink:href="#tree" transform="translate(944 109) scale(1.8)"/>
+  <path fill="#173649" d="M720 342l125-42 115-34v334H659l115-58 54-66-14-81zM0 509l63 8 53 43 23-6 68 46H0z"/>
+  <path fill="#235368" d="M960 304l-170 42 39 20 48 73 13-95zM0 525l54 4 35 50-42-30z"/>
+  <path d="M599 600l40-35 62-14 63 13 17 36zM516 553l14-19 42-4 33 22zM51 481l14-12 22 5 15 7z" fill="#15364b"/>
+  <path d="M465 554h112m36 17h31m62-93h35" stroke="#bce2cc" stroke-width="3"/>
+
+  <g font-family="sans-serif" font-size="15" font-weight="600" fill="white">
+    <rect width="960" height="34" fill="#142837"/>
+    <g stroke="white" fill="none" stroke-width="2">
+      <rect x="17" y="10" width="16" height="14" rx="2"/><path d="M21 14l3 3-3 3m5 0h4M848 14q10-10 20 0m-17 4q7-7 14 0m-10 4q3-3 6 0"/>
+      <rect x="882" y="12" width="22" height="11" rx="2"/><path d="M906 15v5"/>
+    </g>
+    <path d="M885 15h14v5h-14z" fill="#faf6da"/>
+    <text x="43" y="22">Applications</text><text x="165" y="22">Places</text>
+    <text x="458" y="22">17:42</text>
+    <circle cx="933" cy="17" r="6" fill="#f58d62"/>
+    <use xlink:href="#folder" x="31" y="61"/>
+    <use xlink:href="#folder" x="31" y="148"/>
+    <g text-anchor="middle" stroke="#142837" stroke-width="4" paint-order="stroke">
+      <text x="52" y="119">Home</text><text x="52" y="206">Pictures</text>
+    </g>
+  </g>
+</svg>
